@@ -1,0 +1,17 @@
+{
+  "source_name": "IARC/ICO HPV Information Centre \u2014 extracted",
+  "source_url": "https://hpvcentre.net/statistics/reports",
+  "access_date": "2026-04-23",
+  "license": "IARC/ICO HPV Information Centre terms \u2014 free for non-commercial scientific use with citation",
+  "doi_or_citation": "Bruni L, Albero G, Serrano B, et al. ICO/IARC Information Centre on HPV and Cancer (HPV Information Centre). Human Papillomavirus and Related Diseases Report. Per-country HPV16/18 prevalence among women with normal cytology, extracted 2026-04-23 from PDFs at https://hpvcentre.net/statistics/reports/<ISO3>.pdf.",
+  "variables_extracted": [
+    "iso3",
+    "hpv16_18_normal_cytology_pct",
+    "extraction_method"
+  ],
+  "sha256": "59b1c94c8166aa611cfe5069638932417b26a6ec075732ac584b6759775467b4",
+  "file_size_bytes": 2511,
+  "n_countries_requested": 106,
+  "n_extraction_success": 106,
+  "extraction_procedure": "Open PDF, scan page 4 (fallback page 5) for a block mentioning both 'HPV 16' and 'HPV 18'; regex 'Normal cytology\\s+(\\d+.\\d+)' (with tolerance for missing spaces); sanity-filter 0..100."
+}

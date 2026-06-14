@@ -1,0 +1,15 @@
+{
+  "source_name": "WHO Global Health Observatory (GHO) \u2014 processed",
+  "source_url": "https://ghoapi.azureedge.net/api/Adult_curr_smokeless",
+  "access_date": "2026-04-23",
+  "license": "CC BY-NC-SA 3.0 IGO",
+  "doi_or_citation": "WHO GHO Adult_curr_smokeless (prevalence of current smokeless tobacco use among adults, %). Latest available year per country \u2264 2022. Accessed 2026-04-23.",
+  "variables_extracted": [
+    "iso3",
+    "smokeless_current_adult_pct",
+    "smokeless_year",
+    "smokeless_sex"
+  ],
+  "sha256": "5b4d6a75798fd8ca265c808fb69b7883f913c9104e0ef85670066d43596ed3bf",
+  "file_size_bytes": 2422
+}

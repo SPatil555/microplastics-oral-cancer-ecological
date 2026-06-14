@@ -1,0 +1,69 @@
+{
+  "n_countries": 103,
+  "iso_order_sha": null,
+  "W1_knn5": {
+    "n_edges": 515,
+    "n_islands": 0,
+    "n_components": 2,
+    "transform": "row-standardized"
+  },
+  "W2_queen": {
+    "n_edges": 330,
+    "n_islands_raw": 11,
+    "n_components": 6,
+    "transform": "row-standardized",
+    "island_reassignments": [
+      {
+        "island_iso3": "AUS",
+        "assigned_to": "IDN"
+      },
+      {
+        "island_iso3": "CUB",
+        "assigned_to": "DOM"
+      },
+      {
+        "island_iso3": "DOM",
+        "assigned_to": "CUB"
+      },
+      {
+        "island_iso3": "EGY",
+        "assigned_to": "JOR"
+      },
+      {
+        "island_iso3": "ISL",
+        "assigned_to": "IRL"
+      },
+      {
+        "island_iso3": "JPN",
+        "assigned_to": "KOR"
+      },
+      {
+        "island_iso3": "KOR",
+        "assigned_to": "JPN"
+      },
+      {
+        "island_iso3": "LKA",
+        "assigned_to": "IND"
+      },
+      {
+        "island_iso3": "MDG",
+        "assigned_to": "MOZ"
+      },
+      {
+        "island_iso3": "PHL",
+        "assigned_to": "MYS"
+      },
+      {
+        "island_iso3": "TTO",
+        "assigned_to": "VEN"
+      }
+    ]
+  },
+  "W3_invdist": {
+    "n_edges": 1129,
+    "n_components": 3,
+    "transform": "row-standardized",
+    "threshold_km": 2000,
+    "alpha": -1.0
+  }
+}

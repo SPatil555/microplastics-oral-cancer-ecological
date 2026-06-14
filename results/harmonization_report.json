@@ -1,0 +1,16 @@
+{
+  "n_panel": 106,
+  "n_smokeless_joined": 61,
+  "n_hpv_joined": 106,
+  "n_geometry_missing": 3,
+  "geometry_missing_iso3": [
+    "BRB",
+    "LCA",
+    "MUS"
+  ],
+  "complete_case_primary_model": 81,
+  "complete_case_with_smokeless": 49,
+  "complete_case_with_hpv": 81,
+  "complete_case_with_hpv_country_specific": 37,
+  "complete_case_with_smokeless_and_hpv": 49
+}

@@ -1,0 +1,28 @@
+Data license
+============
+
+The files in the data/ and results/ directories are derived from third-party
+public data sources. They are redistributed here under the Creative Commons
+Attribution-NonCommercial-ShareAlike 4.0 International licence
+(CC BY-NC-SA 4.0): https://creativecommons.org/licenses/by-nc-sa/4.0/
+
+This licence was chosen because several of the underlying sources are released
+under CC BY-NC-SA 3.0 IGO (WHO, FAO, GLOBOCAN), which carries non-commercial
+and share-alike terms.
+
+Per-source attribution and the exact licence of each variable are listed in
+data/data_provenance.csv. In summary:
+
+  Lip and oral cavity cancer incidence  GLOBOCAN / IARC      CC BY-NC-SA 3.0 IGO
+  Smoking prevalence                    WHO GHO              CC BY-NC-SA 3.0 IGO
+  Smokeless tobacco prevalence          WHO GHO              CC BY-NC-SA 3.0 IGO
+  Alcohol consumption                   World Bank / WHO     CC BY 4.0
+  GDP per capita                        World Bank           CC BY 4.0
+  Urbanisation                          World Bank           CC BY 4.0
+  Fish / seafood supply                 FAOSTAT              CC BY-NC-SA 3.0 IGO
+  HPV 16/18 prevalence                  ICO/IARC HPV Centre  free for non-commercial scientific use with citation
+  Country geometries                    Natural Earth        public domain
+  Dietary microplastic exposure         compiled from the cited source papers
+
+Anyone reusing these data should cite the original sources listed in
+data/data_provenance.csv in addition to this repository.

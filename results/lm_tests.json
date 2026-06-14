@@ -1,0 +1,33 @@
+{
+  "tests": {
+    "LM_error": {
+      "stat": 1.6046293582750633,
+      "p": 0.2052483950485673
+    },
+    "LM_lag": {
+      "stat": 1.1658179035746121,
+      "p": 0.2802622179975074
+    },
+    "robust_LM_error": {
+      "stat": 0.4388114547004512,
+      "p": 0.5076966740727615
+    },
+    "robust_LM_lag": {
+      "stat": 8.779468979825303,
+      "p": 0.0030463987114106583
+    },
+    "n": 79,
+    "note": "Anselin LM tests on OLS residuals under W1 (k-NN k=5)"
+  },
+  "morans_I_ols": {
+    "label": "OLS residuals under W1",
+    "I": 0.09912942058437918,
+    "expected_I": -0.01282051282051282,
+    "variance": 0.005754786106325786,
+    "z_norm": 1.4757379521724052,
+    "p_norm": 0.140014253367697,
+    "p_sim": 0.082,
+    "n_permutations": 999
+  },
+  "W": "W1_knn5"
+}

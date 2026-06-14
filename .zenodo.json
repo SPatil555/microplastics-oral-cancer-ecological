@@ -1,0 +1,32 @@
+{
+  "title": "Global ecological analysis of dietary microplastic exposure and lip and oral cavity cancer incidence: analysis code and data",
+  "upload_type": "software",
+  "description": "<p>Analysis code and the harmonised country-level dataset for an ecological study of the association between estimated dietary microplastic exposure and age-standardized lip and oral cavity cancer incidence across 106 countries. The pipeline fits an adjusted ordinary least squares model with a restricted cubic spline for microplastic exposure, evaluates residual spatial autocorrelation (Moran's I), runs Anselin's Lagrange multiplier tests, and fits spatial lag, spatial error and spatial Durbin models, followed by sensitivity analyses. See README.md for the run order and data provenance.</p>",
+  "creators": [
+    {
+      "name": "Patil, Shankargouda",
+      "orcid": "0000-0001-7246-5497",
+      "affiliation": "College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA"
+    },
+    {
+      "name": "Bhandi, Shilpa",
+      "orcid": "0000-0002-3354-7956",
+      "affiliation": "College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA"
+    },
+    {
+      "name": "Licari, Frank W.",
+      "orcid": "0000-0001-6230-0103",
+      "affiliation": "College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA"
+    }
+  ],
+  "license": "cc-by-nc-sa-4.0",
+  "access_right": "open",
+  "keywords": [
+    "microplastics",
+    "oral cancer",
+    "ecological study",
+    "spatial econometrics",
+    "spatial lag model",
+    "global health"
+  ]
+}

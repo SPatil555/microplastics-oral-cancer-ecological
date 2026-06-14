@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: >-
+  Global ecological analysis of dietary microplastic exposure and lip and oral
+  cavity cancer incidence: analysis code and data
+message: >-
+  If you use this code or these data, please cite both this repository and the
+  associated article.
+type: software
+authors:
+  - given-names: Shankargouda
+    family-names: Patil
+    orcid: https://orcid.org/0000-0001-7246-5497
+    affiliation: College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA
+    email: spatil@roseman.edu
+  - given-names: Shilpa
+    family-names: Bhandi
+    orcid: https://orcid.org/0000-0002-3354-7956
+    affiliation: College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA
+  - given-names: Frank W.
+    family-names: Licari
+    orcid: https://orcid.org/0000-0001-6230-0103
+    affiliation: College of Dental Medicine, Roseman University of Health Sciences, South Jordan, Utah, USA
+license: MIT
+keywords:
+  - microplastics
+  - oral cancer
+  - ecological study
+  - spatial econometrics
+  - spatial lag model
+  - global health
